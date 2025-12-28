@@ -1,0 +1,9 @@
+Patient Name: John Doe
+Age: 56
+Date of Admission: 12/05/2023
+
+The patient was admitted with complaints of chest pain and shortness of breath.
+He has a history of hypertension and diabetes mellitus.
+An ECG test was performed which showed atrial fibrillation.
+The patient was started on aspirin and metoprolol.
+Follow-up blood tests were scheduled.

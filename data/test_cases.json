@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Patient diagnosed with chronic kidney disease.",
+    "expected_entities": ["chronic kidney disease"]
+  },
+  {
+    "text": "Blood pressure measurement shows hypertension.",
+    "expected_entities": ["blood pressure", "hypertension"]
+  },
+  {
+    "text": "Severe abdominal pain with nausea reported.",
+    "expected_entities": ["pain", "nausea"]
+  },
+  {
+    "text": "Patient underwent cardiac catheterization procedure.",
+    "expected_entities": ["cardiac catheterization"]
+  },
+  {
+    "text": "History of diabetes and hyperlipidemia.",
+    "expected_entities": ["diabetes", "hyperlipidemia"]
+  },
+  {
+    "text": "Physical examination of the abdomen performed.",
+    "expected_entities": ["physical examination", "abdomen"]
+  },
+  {
+    "text": "Laboratory tests show elevated glucose levels.",
+    "expected_entities": ["glucose"]
+  },
+  {
+    "text": "Patient presents with dyspnea and chest discomfort.",
+    "expected_entities": ["dyspnea", "chest"]
+  },
+  {
+    "text": "Radiograph reveals pneumonia in right lung.",
+    "expected_entities": ["radiograph", "pneumonia", "lung"]
+  },
+  {
+    "text": "Angioplasty performed on coronary artery.",
+    "expected_entities": ["angioplasty", "coronary artery"]
+  }
+]
