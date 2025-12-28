@@ -1,5 +1,12 @@
 # 🩺 Explainable Clinical Entity Recognition (De-identified EHR)
 
+[![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/streamlit-1.28%2B-red.svg)](https://streamlit.io/)
+[![Transformers](https://img.shields.io/badge/transformers-4.30%2B-yellow.svg)](https://huggingface.co/transformers/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Accuracy](https://img.shields.io/badge/Accuracy-72.2%25-brightgreen.svg)](MODEL_PERFORMANCE_NOTES.md)
+[![F1 Score](https://img.shields.io/badge/F1--Score-66.7%25-blue.svg)](MODEL_PERFORMANCE_NOTES.md)
+
 ## Project Overview
 This project implements an end-to-end NLP system for extracting clinical entities from Electronic Health Records (EHRs) while ensuring patient privacy through de-identification and providing explainability for model predictions.
 
@@ -273,7 +280,33 @@ ENTITY_COLORS = {
 
 ## 📄 License
 
-This project is for educational purposes only.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+**For Educational and Research Purposes**
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📧 Contact
+
+For questions or feedback, please open an issue in the repository.
+
+---
+
+## ⭐ Star History
+
+If you find this project useful, please consider giving it a star!
 
 ---
 

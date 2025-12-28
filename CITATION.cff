@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EHR Clinical Entity Recognition with Explainability"
+version: 1.0.0
+date-released: 2025-12-28
+url: "https://github.com/yourusername/EHR-CNER-Explainable"
+repository-code: "https://github.com/yourusername/EHR-CNER-Explainable"
+keywords:
+  - clinical-nlp
+  - named-entity-recognition
+  - explainable-ai
+  - healthcare-ai
+  - privacy-preserving-ai
+  - de-identification
+  - transformers
+  - biomedical-nlp
+license: MIT
+abstract: "A complete NLP system for extracting clinical entities from Electronic Health Records (EHRs) with privacy-preserving de-identification and explainability features. The system uses transformer-based models for biomedical named entity recognition, achieving 72% accuracy with comprehensive evaluation metrics."
